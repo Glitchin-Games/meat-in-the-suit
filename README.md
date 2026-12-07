@@ -2,7 +2,7 @@
 
 A top-down tactical roguelike by **Glitchin' Games**. One indestructible suit. Disposable pilots.
 
-**Site:** https://glitchinggames.com/
+**Site:** https://glitchingames.com/meat-in-the-suit/ (studio site: https://glitchingames.com/)
 
 This repository holds the public landing page and the **issue tracker**. The game's
 source is kept private.

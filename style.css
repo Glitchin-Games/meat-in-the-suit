@@ -351,3 +351,15 @@ figcaption { color: var(--term-green); }
 @media (prefers-reduced-motion: reduce) {
   .studio-name::before, .studio-name::after { animation: none; }
 }
+
+/* ---- the bar back to the studio page ---- */
+.topbar {
+  position: absolute; top: 0; left: 0; right: 0;
+  z-index: 5;
+  padding: 14px 24px;
+  font: 400 12px/1 var(--pixel);
+  letter-spacing: .08em;
+}
+.topbar a { color: #e6e8de; text-decoration: none; text-shadow: 2px 2px 0 #000; }
+.topbar a:hover { color: var(--amber); }
+a.studio { text-decoration: none; }
