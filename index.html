@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Meat in the Suit - a squad tactics roguelike | Glitchin' Games</title>
-<meta name="description" content="A colony ship full of frozen people. Something aboard. One suit that cannot be damaged, and a pilot inside it who can.">
+<meta name="description" content="Lead a squad of thawed colonists through an infested colony ship, from inside a suit that cannot be damaged and keeps needing new pilots.">
 <meta property="og:title" content="Meat in the Suit">
-<meta property="og:description" content="A colony ship full of frozen people. Something aboard. One suit that cannot be damaged, and a pilot inside it who can.">
+<meta property="og:description" content="Lead a squad of thawed colonists through an infested colony ship, from inside a suit that cannot be damaged and keeps needing new pilots.">
 <meta property="og:image" content="https://glitchingames.com/meat-in-the-suit/media/workshop.jpg">
 <meta property="og:url" content="https://glitchingames.com/meat-in-the-suit/">
 <meta property="og:type" content="website">
@@ -14,7 +14,7 @@
 <link rel="canonical" href="https://glitchingames.com/meat-in-the-suit/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"VideoGame","name":"Meat in the Suit","url":"https://glitchingames.com/meat-in-the-suit/","description":"A squad tactics roguelike. A colony ship full of frozen people, something aboard, and one maintenance suit that cannot be damaged. The pilot inside it can.","genre":["Roguelike","Real-time tactics"],"gamePlatform":"PC","playMode":["SinglePlayer","MultiPlayer","CoOp"],"numberOfPlayers":{"@type":"QuantitativeValue","minValue":1,"maxValue":8},"image":"https://glitchingames.com/meat-in-the-suit/media/workshop.jpg","author":{"@type":"Organization","name":"Glitchin' Games","url":"https://glitchingames.com/"},"trailer":{"@type":"VideoObject","name":"Meat in the Suit story trailer","description":"The story trailer for Meat in the Suit.","contentUrl":"https://glitchingames.com/meat-in-the-suit/media/story-trailer.mp4","thumbnailUrl":"https://glitchingames.com/meat-in-the-suit/media/story-trailer.jpg","uploadDate":"2026-12-05"}}
+{"@context":"https://schema.org","@type":"VideoGame","name":"Meat in the Suit","url":"https://glitchingames.com/meat-in-the-suit/","description":"A squad tactics roguelike about an infested colony ship and a maintenance suit that cannot be damaged, unlike the pilot inside it.","genre":["Roguelike","Real-time tactics"],"gamePlatform":"PC","playMode":["SinglePlayer","MultiPlayer","CoOp"],"numberOfPlayers":{"@type":"QuantitativeValue","minValue":1,"maxValue":8},"image":"https://glitchingames.com/meat-in-the-suit/media/workshop.jpg","author":{"@type":"Organization","name":"Glitchin' Games","url":"https://glitchingames.com/"},"trailer":{"@type":"VideoObject","name":"Meat in the Suit story trailer","description":"The story trailer for Meat in the Suit.","contentUrl":"https://glitchingames.com/meat-in-the-suit/media/story-trailer.mp4","thumbnailUrl":"https://glitchingames.com/meat-in-the-suit/media/story-trailer.jpg","uploadDate":"2026-12-05"}}
 </script>
 <meta name="author" content="Glitchin' Games">
 <meta property="og:site_name" content="Glitchin' Games">
@@ -29,31 +29,36 @@
 <nav class="topbar"><a href="https://glitchingames.com/">&lt; GLITCHIN' GAMES</a></nav>
 
 <header class="hero">
-  <img class="hero-art" src="media/hero-ship.jpg" alt="Colony Ship CS-22H in orbit">
-  <div class="hero-shade"></div>
+  <img class="hero-art" src="media/bay.jpg" width="1920" height="860" fetchpriority="high"
+    alt="Three pilots frozen in glowing blue tubes, beside the empty suit on its stand">
   <div class="hero-text">
-    <pre class="term boot" aria-label="Ship log">
+    <p class="pretitle">Put new</p>
+    <h1>Meat in the Suit</h1>
+    <div class="hero-foot">
+      <div>
+        <p class="logline">A squad tactics roguelike about a suit that cannot be damaged
+        and the pilots who keep dying in it.</p>
+        <nav class="cta">
+          <a class="btn" href="#trailer">Watch the trailers</a>
+          <a class="btn ghost" href="#how-it-plays">How it plays</a>
+          <a class="btn ghost" href="#multiplayer">Multiplayer</a>
+        </nav>
+      </div>
+      <pre class="term boot" aria-label="Ship log">
 <span>MOTHER // COLONY SHIP CS-22H</span>
 <span>&gt; PILOT 0413 .......... VITALS NIL</span>
 <span>&gt; SUIT ............... INTACT</span>
 <span>&gt; DATE: STD::ERR INTEGER OVERFLOW</span>
 <span>&gt; THAWING PILOT 0414<i class="cursor"></i></span></pre>
-    <p class="pretitle">Put new</p>
-    <h1>Meat in the Suit</h1>
-    <p class="logline">A squad tactics roguelike. One suit that cannot be damaged.
-    The pilot inside it can.</p>
-    <nav class="cta">
-      <a class="btn" href="#trailer">Watch the trailers</a>
-      <a class="btn ghost" href="#how-it-plays">How it plays</a>
-      <a class="btn ghost" href="#multiplayer">Multiplayer</a>
-    </nav>
+    </div>
   </div>
 </header>
 
 <main>
 
-  <section class="status panel">
-    <pre class="term">
+  <section class="status scene">
+    <img class="scene-art" src="media/cryo-hall.jpg" width="1920" height="860" alt="" loading="lazy">
+    <pre class="term panel">
 <span class="dim">MOTHER // COLONY SHIP CS-22H</span>
 &gt; COLONISTS .......... ON ICE
 &gt; ARRIVAL ............ PENDING
@@ -65,54 +70,82 @@
     <div class="status-text">
       <p class="lead">
         Somewhere in the dark, a colony ship is still carrying millions of people to a world
-        none of them have seen. Mother keeps them safe.
+        none of them have seen, and Mother will spend as many of them as it takes to get the
+        rest there.
       </p>
-      <p class="lead">At any cost.</p>
     </div>
   </section>
 
   <section id="how-it-plays" class="features four">
     <article class="panel">
+      <img src="media/fight-squad.jpg" width="1120" height="630" alt="The suit walking out with rifle, torch and bulwark troopers around it" loading="lazy">
       <p class="tag">&gt; SQUAD RTS</p>
       <h2>Command the whole squad</h2>
-      <p>Command the suit and every marine Mother thaws. Where you put them decides who
-      gets bitten.</p>
+      <p>Command the suit and every marine Mother thaws, and decide who stands in front
+      when the swarm comes through the door.</p>
     </article>
     <article class="panel">
+      <img src="media/fight-micro.jpg" width="1120" height="630" alt="A boss marking the floor with orange circles and pink lines around the squad" loading="lazy">
       <p class="tag">&gt; MICRO</p>
       <h2>Every second of a fight</h2>
-      <p>Fire, step, fire. Pull the wounded out of the front rank, split the squad off a
-      bile circle, snipe the bomb before it reaches the line.</p>
+      <p>Pull the wounded out of the front rank, split the squad off a bile circle and
+      snipe the bomb before it reaches the line.</p>
     </article>
     <article class="panel">
+      <img src="media/fight-overclock.jpg" width="1120" height="630" alt="A tight squad holding against a swarm as an explosion goes off in front of it" loading="lazy">
       <p class="tag">&gt; OVERCLOCK</p>
       <h2>Buy yourself a second</h2>
       <p>When the room goes wrong, slow the fight to a crawl and take the time to give the
       order that saves the squad.</p>
     </article>
     <article class="panel">
+      <img src="media/fight-counters.jpg" width="1120" height="630" alt="The suit and its troopers firing into a burning swarm" loading="lazy">
       <p class="tag">&gt; COUNTERS</p>
       <h2>Right squad, right room</h2>
-      <p>Rifles crack carapace, flame melts the swarm, the suit's gun opens armour. Bring the
-      squad the room needs, and put each trooper where it counts.</p>
+      <p>Rifles crack carapace, flame melts the swarm and the suit's gun opens armour, so
+      the squad that cleared the last room may be the wrong one for the next.</p>
     </article>
   </section>
 
-  <p class="plain">Clear the ship deck by deck. Die. Go again.</p>
+  <section class="again scene">
+    <img class="scene-art" src="media/fight-boss.jpg" width="1920" height="860" loading="lazy"
+      alt="A huge armoured alien crashing through its own swarm into the suit">
+    <p class="plain">Clear the ship deck by deck until it kills you, then send the next pilot.</p>
+  </section>
 
   <section id="multiplayer" class="multiplayer">
     <h2 class="section-title">Play together</h2>
     <div class="features">
       <article class="panel">
+        <svg class="rings" viewBox="0 0 490 120" aria-hidden="true">
+          <g class="you" transform="translate(210 38)"><ellipse rx="25" ry="13"/><path d="M-7 2v-20h14v20z"/></g>
+          <g class="you" transform="translate(262 34)"><ellipse rx="25" ry="13"/><path d="M-7 2v-20h14v20z"/></g>
+          <g class="you" transform="translate(178 62)"><ellipse rx="25" ry="13"/><path d="M-7 2v-20h14v20z"/></g>
+          <g class="you" transform="translate(232 62)"><ellipse rx="25" ry="13"/><path d="M-7 2v-20h14v20z"/></g>
+          <g class="you" transform="translate(288 60)"><ellipse rx="25" ry="13"/><path d="M-7 2v-20h14v20z"/></g>
+          <g class="you" transform="translate(204 88)"><ellipse rx="25" ry="13"/><path d="M-7 2v-20h14v20z"/></g>
+          <g class="you" transform="translate(258 88)"><ellipse rx="25" ry="13"/><path d="M-7 2v-20h14v20z"/></g>
+          <g class="you" transform="translate(312 86)"><ellipse rx="25" ry="13"/><path d="M-7 2v-20h14v20z"/></g>
+        </svg>
         <p class="tag">&gt; CO-OP</p>
         <h2>Bring your friends</h2>
-        <p>Your suits, your squads, one ship. Hold the line together, and drag each other out
-        when it breaks.</p>
+        <p>Take your suits and squads aboard the same ship, hold the line together and drag
+        each other out when it breaks.</p>
       </article>
       <article class="panel">
+        <svg class="rings" viewBox="0 0 490 120" aria-hidden="true">
+          <g class="foe" transform="translate(52 40)"><ellipse rx="25" ry="13"/><path d="M-7 2v-20h14v20z"/></g>
+          <g class="foe" transform="translate(150 92)"><ellipse rx="25" ry="13"/><path d="M-7 2v-20h14v20z"/></g>
+          <g class="foe" transform="translate(196 34)"><ellipse rx="25" ry="13"/><path d="M-7 2v-20h14v20z"/></g>
+          <g class="you" transform="translate(262 70)"><ellipse rx="25" ry="13"/><path d="M-7 2v-20h14v20z"/></g>
+          <g class="foe" transform="translate(330 32)"><ellipse rx="25" ry="13"/><path d="M-7 2v-20h14v20z"/></g>
+          <g class="foe" transform="translate(368 94)"><ellipse rx="25" ry="13"/><path d="M-7 2v-20h14v20z"/></g>
+          <g class="foe" transform="translate(434 48)"><ellipse rx="25" ry="13"/><path d="M-7 2v-20h14v20z"/></g>
+          <g class="foe" transform="translate(82 98)"><ellipse rx="25" ry="13"/><path d="M-7 2v-20h14v20z"/></g>
+        </svg>
         <p class="tag">&gt; VERSUS</p>
         <h2>Last suit standing</h2>
-        <p>Every pilot for themselves, on a ship that wants all of you dead. Find the others
+        <p>Hunt the other pilots through a ship that wants all of you dead, and find them
         before the swarm finds you.</p>
       </article>
     </div>
