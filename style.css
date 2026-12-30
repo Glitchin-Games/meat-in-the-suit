@@ -256,6 +256,10 @@ figure { margin: 0; }
 figure.panel { padding: 18px 10px 10px; }
 figure img, figure video { width: 100%; border: 1px solid #000; background: #000; }
 figcaption { padding: 10px 6px 2px; font: 400 22px/1.2 var(--term); color: var(--term-green); }
+.shots { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.shots .section-title { grid-column: 1 / -1; }
+.shots a { display: block; }
+.shots img { height: auto; }
 .embed { position: relative; aspect-ratio: 16 / 9; }
 .embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 
@@ -362,6 +366,7 @@ a:focus-visible, video:focus-visible {
   .four .panel:nth-child(n) { grid-column: auto; }
   .features img { height: auto; aspect-ratio: 16 / 9; }
   main > section { margin-bottom: 80px; }
+  .shots { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 600px) {
   :root { --gutter: 16px; }

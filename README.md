@@ -16,5 +16,5 @@ source is kept private.
 ## Editing the site
 
 It is plain HTML - `index.html`, `style.css`, and images/video in `media/`.
-Screenshot and video blocks to copy are in a comment in the `#trailer` section of
-`index.html`. Push to `main` and GitHub Pages republishes within a minute.
+Video blocks to copy are in a comment in the `#trailer` section of `index.html`; the
+screenshots are in `#screenshots`. Push to `main` and GitHub Pages republishes within a minute.
